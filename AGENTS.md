@@ -21,3 +21,4 @@ All Python packages are installed via pip: `planet`, `rasterio`, `shapely`, `num
 - `jupyter` and `jupyterlab` binaries install to `~/.local/bin`; ensure this is on `PATH`.
 - There is no `requirements.txt` in this repo; dependencies must be installed manually.
 - The notebook was designed for Google Colab (Python 3.12); it works locally with the same Python version.
+- If `PL_API_KEY` is set **after** JupyterLab is already running, you must restart the JupyterLab process (not just the kernel) for the notebook to pick up the new environment variable.
